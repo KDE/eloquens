@@ -127,7 +127,7 @@ msgstr "Almaşiş buferiga nusxalaş"
 #: src/ui/PageHeader.qml:52
 #, kde-format
 msgid "Configure Eloquens"
-msgstr "Eloquensʼni sozlaş"
+msgstr "Eloquensni sozlaş"
 
 #: src/ui/PageHeader.qml:67
 #, kde-format
